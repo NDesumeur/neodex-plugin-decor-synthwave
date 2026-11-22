@@ -1,0 +1,9 @@
+{
+  "pluginId": "neodex.decorsynthwave",
+  "repo": "NDesumeur/neodex-plugin-decor-synthwave",
+  "version": "1.0.0",
+  "sha256": "807f33c693cfa2909906da0ff23fb24761d1517475739157cfe9034466729606",
+  "approvedAt": "2026-11-22T19:05:25.748Z",
+  "neobase": ">=4.1.0",
+  "signature": "AdzWFKzvrwGsj5u1GZSdJroWmo3CDDqzO/UldfcEsALeb+HKzS8k7VTXtKgLacrrB3wgRTDEmpm6X6EKhVirAg=="
+}
